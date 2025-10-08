@@ -1,0 +1,19 @@
+/* Soluzione qui */
+@media screen and (min-width: 768px) {
+    #topbar {
+        justify-content: flex-start;
+    }
+
+    main {
+        padding: 80px;
+    }
+
+    .recipe-origin {
+        display: inline;
+    }
+
+    .recipe-name {
+        font-size: 40px;
+    }
+}
+
