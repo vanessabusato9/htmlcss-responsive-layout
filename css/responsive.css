@@ -1,19 +1,108 @@
 /* Soluzione qui */
 @media screen and (min-width: 768px) {
+
+    /*Modalità Tablet (sopra i 768px)*/
+
+    /*Il logo nell'header si allinea a sinistra*/
     #topbar {
         justify-content: flex-start;
     }
 
+
+    /*Il padding del contenuto principale della pagina aumenta*/
     main {
         padding: 80px;
     }
 
+    /*Compare il testo "(Dolce Tradizionale)"*/
     .recipe-origin {
         display: inline;
     }
 
+    /*La grandezza del titolo diventa più grande*/
     .recipe-name {
         font-size: 40px;
     }
+
+    /*Le informazioni della ricetta sotto il video si dispongono a griglia*/
+    ul {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .quick-notes li {
+        width: 33%;
+    }
+
+    /*I bottoni social si allargano*/
+    .btn {
+        padding: 10px 45px;
+    }
+
+    /*compare il banner pubblicitario*/
+    .ads {
+        max-width: 1100px;
+        display: block;
+        margin: 0 auto;
+        margin-top: 50px;
+        margin-bottom: 50px;
+    }
+
+    /*l'immagine nella descrizione della ricetta viene circondata dal testo*/
+    /*.presentation p {
+        display: flex;
+        align-items: flex-start;
+        gap: 20px;
+        flex-wrap: wrap;
+    
+    }*/
+
+    /*
+    .presentation p img {
+        max-width: 30%;
+    }*/
+
+
 }
 
+@media screen and (min-width: 992px) {
+    /*Modalità Desktop (sopra i 992px)*/
+
+    /*La grandezza del titolo della ricetta aumenta ancora di più*/
+    .recipe-name {
+        font-size: 80px;
+    }
+
+    /*Le informazioni della ricetta tornano a disporsi una sotto l'altra*/
+
+
+    /*Il video e le altre informazioni della ricetta si dispongono uno accanto all'altro*/
+    .recipe-video {
+        height: auto;
+        width: 100%;
+    }
+
+    .recipe-card {
+        display: flex;
+        justify-content: flex-start;
+    }
+
+    .quick-notes li {
+        width: 100%;
+    }
+
+
+    /*Compaiono i nomi delle piattaforme social*/
+    .social-networks .label {
+        display: inline;
+    }
+
+
+    /*Nel footer i dati del sito e il menu di navigazione di dispongono sulla stessa linea ma su lati opposti*/
+    footer {
+        display: flex;
+        justify-content: space-between;
+    }
+
+
+}
